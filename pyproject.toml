@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pybrs"
+version = "0.1.0"
+description = "Python/C to BrightScript live converter and runtime for Roku OS"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "GPL-3.0-or-later"}
+authors = [{name = "BrightScript Runtime Project Contributors"}]
+
+[project.scripts]
+py2brs = "py2brs.cli:main"
+c2brs = "c2brs.cli:main"
+pybrs-live = "tools.live_runner:main"
+
+[tool.setuptools.packages.find]
+include = ["py2brs*", "c2brs*", "tools*"]
